@@ -1,0 +1,466 @@
+fileFormatVersion: 2
+guid: fb739789b7f821840892369cf4741da2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2790451316301281796
+    second: BigE_Atk_0
+  - first:
+      213: 6844719251045212720
+    second: BigE_Atk_1
+  - first:
+      213: -3167292608184959201
+    second: BigE_Atk_2
+  - first:
+      213: -1743815911480684072
+    second: BigE_Atk_3
+  - first:
+      213: -4620114455380355956
+    second: BigE_Atk_4
+  - first:
+      213: -5040387266755737463
+    second: BigE_Atk_5
+  - first:
+      213: -2147847441665468842
+    second: BigE_Atk_6
+  - first:
+      213: 5555371397990570537
+    second: BigE_Atk_7
+  - first:
+      213: -1495563366012078748
+    second: BigE_Atk_8
+  - first:
+      213: 7048505601997582823
+    second: BigE_Atk_9
+  - first:
+      213: 6393601418340550492
+    second: BigE_Atk_10
+  - first:
+      213: 3901266530080608893
+    second: BigE_Atk_11
+  - first:
+      213: 2242198054934912090
+    second: BigE_Atk_12
+  - first:
+      213: 4257468697611992749
+    second: BigE_Atk_13
+  - first:
+      213: -8718674221483740392
+    second: BigE_Atk_14
+  - first:
+      213: -685788806163512842
+    second: BigE_Atk_15
+  - first:
+      213: 8019087730096458348
+    second: BigE_Atk_16
+  - first:
+      213: -1072662200150305952
+    second: BigE_Atk_17
+  - first:
+      213: 4540322236511262414
+    second: BigE_Atk_18
+  - first:
+      213: 7498314859566926801
+    second: BigE_Atk_19
+  - first:
+      213: 2194098193842692630
+    second: BigE_Atk_20
+  - first:
+      213: 2179439720589070013
+    second: BigE_Atk_21
+  - first:
+      213: 5486618647140340708
+    second: BigE_Atk_22
+  - first:
+      213: 4365129108753181007
+    second: BigE_Atk_23
+  - first:
+      213: -4261756915818700139
+    second: BigE_Atk_24
+  - first:
+      213: -2691663652129959367
+    second: BigE_Atk_25
+  - first:
+      213: -6161842077977959496
+    second: BigE_Atk_26
+  - first:
+      213: -5420293645570667212
+    second: BigE_Atk_27
+  - first:
+      213: 7831029836003457840
+    second: BigE_Atk_28
+  - first:
+      213: -2297284605859097539
+    second: BigE_Atk_29
+  - first:
+      213: 2035456177008928323
+    second: BigE_Atk_30
+  - first:
+      213: 1733613945804082290
+    second: BigE_Atk_31
+  - first:
+      213: -8372229037254520496
+    second: BigE_Atk_32
+  - first:
+      213: -7088467783036228241
+    second: BigE_Atk_33
+  - first:
+      213: -7824980814981427657
+    second: BigE_Atk_34
+  - first:
+      213: -9171300996600689408
+    second: BigE_Atk_35
+  - first:
+      213: 5658579394058814899
+    second: BigE_Atk_36
+  - first:
+      213: -3492672881621650600
+    second: BigE_Atk_37
+  - first:
+      213: 547974244456445453
+    second: BigE_Atk_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BigE_Atk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.34375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ab82f00bca9b620800000000000000
+      internalID: 2790451316301281796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BigE_Atk_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.34375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032e3d9d4e35dfe50800000000000000
+      internalID: 6844719251045212720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BigE_Atk_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.34375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f3a6567248b04d0800000000000000
+      internalID: -3167292608184959201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BigE_Atk_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.34375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1158aeaa8bcc7e0800000000000000
+      internalID: -1743815911480684072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BigE_Atk_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.34375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c841869916e02efb0800000000000000
+      internalID: -4620114455380355956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BigE_Atk_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.34375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9884f9a6c72fc0ab0800000000000000
+      internalID: -5040387266755737463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BigE_Atk_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.34375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6565ccfa1205132e0800000000000000
+      internalID: -2147847441665468842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BigE_Atk_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.34375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ad7945ad4a81d40800000000000000
+      internalID: 5555371397990570537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BigE_Atk_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.34375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46533cdda01be3be0800000000000000
+      internalID: -1495563366012078748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BigE_Atk_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.34375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1ba6c108251d160800000000000000
+      internalID: 7048505601997582823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3654472382de3164f881fcf9212bc13f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.34375,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":1,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      BigE_Atk_0: 2790451316301281796
+      BigE_Atk_1: 6844719251045212720
+      BigE_Atk_2: -3167292608184959201
+      BigE_Atk_3: -1743815911480684072
+      BigE_Atk_4: -4620114455380355956
+      BigE_Atk_5: -5040387266755737463
+      BigE_Atk_6: -2147847441665468842
+      BigE_Atk_7: 5555371397990570537
+      BigE_Atk_8: -1495563366012078748
+      BigE_Atk_9: 7048505601997582823
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

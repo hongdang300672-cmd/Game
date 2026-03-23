@@ -1,0 +1,641 @@
+fileFormatVersion: 2
+guid: e423422813b0e8242a4ebf7cb21e4ee6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8977107353782844523
+    second: witch_Atk_0
+  - first:
+      213: 5762572976715753752
+    second: witch_Atk_1
+  - first:
+      213: -8671855640529795307
+    second: witch_Atk_2
+  - first:
+      213: 7217866966753137954
+    second: witch_Atk_3
+  - first:
+      213: 1158953168526543859
+    second: witch_Atk_4
+  - first:
+      213: 3772772908771369402
+    second: witch_Atk_5
+  - first:
+      213: -6081591890850050770
+    second: witch_Atk_6
+  - first:
+      213: -3753301042218531540
+    second: witch_Atk_7
+  - first:
+      213: 8747638714757675393
+    second: witch_Atk_8
+  - first:
+      213: -5850543236740397830
+    second: witch_Atk_9
+  - first:
+      213: 2468534519204912842
+    second: witch_Atk_10
+  - first:
+      213: 4771317862656248810
+    second: witch_Atk_11
+  - first:
+      213: -2548328067813385783
+    second: witch_Atk_12
+  - first:
+      213: -8348630105787668779
+    second: witch_Atk_13
+  - first:
+      213: -4774540929125077460
+    second: witch_Atk_14
+  - first:
+      213: -8884768063087834169
+    second: witch_Atk_15
+  - first:
+      213: 5289334293216363423
+    second: witch_Atk_16
+  - first:
+      213: -8524130491456829593
+    second: witch_Atk_17
+  - first:
+      213: 8518070556280002060
+    second: witch_Atk_18
+  - first:
+      213: -2577229904651249018
+    second: witch_Atk_19
+  - first:
+      213: 5337909979277148693
+    second: witch_Atk_20
+  - first:
+      213: 961494862596427991
+    second: witch_Atk_21
+  - first:
+      213: 5343582711430934297
+    second: witch_Atk_22
+  - first:
+      213: 2341235243218318675
+    second: witch_Atk_23
+  - first:
+      213: -2925987329427190060
+    second: witch_Atk_24
+  - first:
+      213: -1330720819428615341
+    second: witch_Atk_25
+  - first:
+      213: -2395536294657207500
+    second: witch_Atk_26
+  - first:
+      213: 1689279109255823836
+    second: witch_Atk_27
+  - first:
+      213: 2519327120681314647
+    second: witch_Atk_28
+  - first:
+      213: 1345153121670850056
+    second: witch_Atk_29
+  - first:
+      213: -106413348887167888
+    second: witch_Atk_30
+  - first:
+      213: 2526212580518359777
+    second: witch_Atk_31
+  - first:
+      213: 2325113533736995330
+    second: witch_Atk_32
+  - first:
+      213: -3645296517048955551
+    second: witch_Atk_33
+  - first:
+      213: -6059961202610065110
+    second: witch_Atk_34
+  - first:
+      213: 1010522639896523170
+    second: witch_Atk_35
+  - first:
+      213: -1290319103675596140
+    second: witch_Atk_36
+  - first:
+      213: -5874043662658828130
+    second: witch_Atk_37
+  - first:
+      213: -637265643627052683
+    second: witch_Atk_38
+  - first:
+      213: -8937033459026840696
+    second: witch_Atk_39
+  - first:
+      213: -2029062901357938458
+    second: witch_Atk_40
+  - first:
+      213: -8615271923003336965
+    second: witch_Atk_41
+  - first:
+      213: -4715751377807379682
+    second: witch_Atk_42
+  - first:
+      213: 4834959470899506403
+    second: witch_Atk_43
+  - first:
+      213: -488469887838848827
+    second: witch_Atk_44
+  - first:
+      213: 1683308888842712504
+    second: witch_Atk_45
+  - first:
+      213: -6698390016566255137
+    second: witch_Atk_46
+  - first:
+      213: 6698040656846682323
+    second: witch_Atk_47
+  - first:
+      213: 7328535563358031883
+    second: witch_Atk_48
+  - first:
+      213: 8551719496840927730
+    second: witch_Atk_49
+  - first:
+      213: 7168715742494160368
+    second: witch_Atk_50
+  - first:
+      213: -2844283864012304863
+    second: witch_Atk_51
+  - first:
+      213: -1898224833713150242
+    second: witch_Atk_52
+  - first:
+      213: 3756576544225332186
+    second: witch_Atk_53
+  - first:
+      213: 3037935878578623219
+    second: witch_Atk_54
+  - first:
+      213: -961862228801091714
+    second: witch_Atk_55
+  - first:
+      213: -1822807153438833112
+    second: witch_Atk_56
+  - first:
+      213: 8120518315461260243
+    second: witch_Atk_57
+  - first:
+      213: 3834326407706816775
+    second: witch_Atk_58
+  - first:
+      213: -5600996853317930145
+    second: witch_Atk_59
+  - first:
+      213: 7498816902305679902
+    second: witch_Atk_60
+  - first:
+      213: -5562326314300489798
+    second: witch_Atk_61
+  - first:
+      213: -833525384968639811
+    second: witch_Atk_62
+  - first:
+      213: -7250303059945739160
+    second: witch_Atk_63
+  - first:
+      213: 8243969040936826129
+    second: witch_Atk_64
+  - first:
+      213: 6978128453436341182
+    second: witch_Atk_65
+  - first:
+      213: -3044671278365180027
+    second: witch_Atk_66
+  - first:
+      213: 6823884979656335026
+    second: witch_Atk_67
+  - first:
+      213: -4499181162411929812
+    second: witch_Atk_68
+  - first:
+      213: -7660081856465249965
+    second: witch_Atk_69
+  - first:
+      213: 9216596164958474167
+    second: witch_Atk_70
+  - first:
+      213: -1404384032751278317
+    second: witch_Atk_71
+  - first:
+      213: -214563904348225519
+    second: witch_Atk_72
+  - first:
+      213: -6933101536481821350
+    second: witch_Atk_73
+  - first:
+      213: 7853167192699648956
+    second: witch_Atk_74
+  - first:
+      213: 5083899950108970371
+    second: witch_Atk_75
+  - first:
+      213: 5043190991041513310
+    second: witch_Atk_76
+  - first:
+      213: 5329204529657401089
+    second: witch_Atk_77
+  - first:
+      213: 7670542001023906486
+    second: witch_Atk_78
+  - first:
+      213: 7716183443666584719
+    second: witch_Atk_79
+  - first:
+      213: 472129741802282559
+    second: witch_Atk_80
+  - first:
+      213: -4488696039664363089
+    second: witch_Atk_81
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: witch_Atk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.28515625, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5930a3bac68ea6380800000000000000
+      internalID: -8977107353782844523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_Atk_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.28515625, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81968654795c8ff40800000000000000
+      internalID: 5762572976715753752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_Atk_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.28515625, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51701ca8d3167a780800000000000000
+      internalID: -8671855640529795307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_Atk_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.28515625, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225d85da3c30b2460800000000000000
+      internalID: 7217866966753137954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_Atk_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.28515625, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb865134cd651010800000000000000
+      internalID: 1158953168526543859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_Atk_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.28515625, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1e885b8f49b5430800000000000000
+      internalID: 3772772908771369402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_Atk_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.28515625, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d8cfc9568d99ba0800000000000000
+      internalID: -6081591890850050770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_Atk_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.28515625, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c250673869899ebc0800000000000000
+      internalID: -3753301042218531540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_Atk_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.28515625, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189f598601bd56970800000000000000
+      internalID: 8747638714757675393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_Atk_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.28515625, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af446077ce1becea0800000000000000
+      internalID: -5850543236740397830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_Atk_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.28515625, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace9ffcf01ff14220800000000000000
+      internalID: 2468534519204912842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: witch_Atk_11
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.28515625, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb0a1a0150273240800000000000000
+      internalID: 4771317862656248810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2601e90479a0d354c8bf2cf058b32ea2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.28515625,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":1,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      witch_Atk_0: -8977107353782844523
+      witch_Atk_1: 5762572976715753752
+      witch_Atk_10: 2468534519204912842
+      witch_Atk_11: 4771317862656248810
+      witch_Atk_2: -8671855640529795307
+      witch_Atk_3: 7217866966753137954
+      witch_Atk_4: 1158953168526543859
+      witch_Atk_5: 3772772908771369402
+      witch_Atk_6: -6081591890850050770
+      witch_Atk_7: -3753301042218531540
+      witch_Atk_8: 8747638714757675393
+      witch_Atk_9: -5850543236740397830
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
